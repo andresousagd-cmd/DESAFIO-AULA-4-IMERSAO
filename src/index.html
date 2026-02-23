@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Catálogo Inteligente — DevAcademy</title>
+  <meta name="description" content="Catálogo de cursos DevAcademy — rápido, acessível e responsivo" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <h1 class="brand">DevAcademy</h1>
+      <button id="menuToggle" class="hamburger" aria-controls="siteNav" aria-expanded="false" aria-label="Abrir menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+    <nav id="siteNav" class="site-nav" aria-hidden="true">
+      <ul>
+        <li><a href="#catalog">Cursos</a></li>
+        <li><a href="#about">Sobre</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container">
+        <p class="eyebrow">Catálogo</p>
+        <h2 class="hero-title">Aprenda tecnologias modernas — escolha seu próximo curso</h2>
+        <p class="lead">Filtro em tempo real, layout fluido e foco em acessibilidade.</p>
+      </div>
+    </section>
+
+    <section id="catalog" class="catalog container" aria-labelledby="catalogTitle">
+      <div class="catalog-controls">
+        <label for="searchInput" class="visually-hidden">Pesquisar cursos</label>
+        <input id="searchInput" class="search" placeholder="Buscar por nome ou tag..." aria-label="Buscar cursos" />
+        <select id="levelFilter" aria-label="Filtrar por nível">
+          <option value="">Todos os níveis</option>
+          <option value="Iniciante">Iniciante</option>
+          <option value="Intermediário">Intermediário</option>
+          <option value="Avançado">Avançado</option>
+        </select>
+      </div>
+
+      <h3 id="catalogTitle" class="visually-hidden">Lista de cursos</h3>
+      <section id="coursesList" class="courses-grid" aria-live="polite"></section>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>Sobre</h2>
+      <p>Exemplo de catálogo com práticas modernas de CSS e TypeScript.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>&copy; DevAcademy — Exemplo técnico</p>
+  </footer>
+
+  <script src="main.js" type="module"></script>
+</body>
+</html>

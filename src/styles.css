@@ -1,0 +1,51 @@
+:root{
+  --accent:#00f2ff;
+  --bg:#0f172a;
+  --panel:#1e293b;
+  --text:#f8fafc;
+}
+
+/* Base mobile-first sizing using clamp */
+html{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif; font-size:clamp(14px, 1.8vw, 18px); background:var(--bg); color:var(--text);}
+body{margin:0;line-height:1.4}
+.container{padding:clamp(0.75rem,2vw,1.25rem);}
+
+.site-header{background:linear-gradient(90deg,var(--panel),rgba(30,41,59,.9));}
+.header-row{display:flex;align-items:center;justify-content:space-between}
+.brand{font-size:clamp(1.25rem,4vw,1.75rem);margin:0;padding:0.25rem 0}
+
+.hamburger{background:none;border:0;padding:0.4rem;display:inline-flex;flex-direction:column;gap:0.18rem}
+.hamburger:focus{outline:3px solid var(--accent);}
+.hamburger .bar{display:block;width:1.8rem;height:2px;background:var(--text);}
+
+.site-nav{display:none}
+.site-nav.open{display:block;background:transparent;padding-bottom:0.5rem}
+.site-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1rem}
+.site-nav a{color:var(--text);text-decoration:none}
+
+.hero{padding-top:clamp(1rem,4vw,2rem);padding-bottom:clamp(1rem,4vw,2rem)}
+.eyebrow{color:var(--accent);margin:0;text-transform:uppercase;font-weight:600}
+.hero-title{margin:.25rem 0 0;font-size:clamp(1.1rem,5vw,2rem)}
+.lead{opacity:.9}
+
+.catalog-controls{display:flex;gap:0.5rem;flex-wrap:wrap;margin-bottom:clamp(0.75rem,2vw,1.25rem)}
+.search{flex:1 1 180px;padding:clamp(.5rem,2vw,.8rem);border-radius:8px;border:1px solid rgba(248,250,252,.08);background:var(--panel);color:var(--text)}
+select{padding:clamp(.45rem,1.5vw,.75rem);border-radius:8px;border:1px solid rgba(248,250,252,.06);background:var(--panel);color:var(--text)}
+
+.courses-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:clamp(.75rem,2vw,1.5rem)}
+.course-card{background:linear-gradient(180deg,rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:clamp(.75rem,2vw,1.25rem);border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+.course-card h4{margin:0 0 .25rem;font-size:clamp(1rem,3vw,1.1rem)}
+.meta{font-size:clamp(.8rem,2vw,.9rem);opacity:.85}
+
+.about{padding:clamp(1rem,3vw,1.5rem) 0}
+
+.site-footer{padding:clamp(.75rem,2vw,1rem);text-align:center;font-size:.9rem}
+
+.visually-hidden{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
+
+/* Larger screens add minor layout complexity (mobile-first) */
+@media (min-width:900px){
+  .container{max-width:1100px;margin-inline:auto}
+  .site-nav{display:block}
+  .site-nav ul{gap:2rem}
+}

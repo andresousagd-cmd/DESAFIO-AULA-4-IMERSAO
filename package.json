@@ -1,0 +1,15 @@
+{
+  "name": "catalogo-devacademy",
+  "version": "1.0.0",
+  "description": "Catálogo inteligente de cursos — desafio técnico",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --outfile=dist/main.js --minify && cpx \"src/*.html\" dist && cpx \"src/*.css\" dist && cpx \"src/*.json\" dist",
+    "start": "http-server dist -c-1",
+    "dev": "npm run build && npm run start"
+  },
+  "devDependencies": {
+    "esbuild": "^0.19.0",
+    "cpx": "^1.5.0",
+    "http-server": "^14.1.1"
+  }
+}

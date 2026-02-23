@@ -1,0 +1,7 @@
+[
+  {"title":"Fundamentos de JavaScript","tag":"javascript","duration":"12h","level":"Iniciante","description":"Bases da linguagem e ES6+"},
+  {"title":"TypeScript Avançado","tag":"typescript","duration":"16h","level":"Intermediário","description":"Tipos avançados e patterns"},
+  {"title":"React com Vite","tag":"react","duration":"20h","level":"Intermediário","description":"Criando SPAs performáticas"},
+  {"title":"Node.js e API REST","tag":"node","duration":"14h","level":"Iniciante","description":"Servidores e endpoints"},
+  {"title":"Arquitetura Cloud nativa","tag":"cloud","duration":"24h","level":"Avançado","description":"Escalabilidade e observabilidade"}
+]
